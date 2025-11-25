@@ -1,0 +1,16 @@
+
+
+select * from employess
+
+23)select employeeID,COUNT(Lastname)[Total no. of employees] from employess
+group by employeeID
+
+24)select * from employess
+where HireDate = '2020-03-10'
+
+select * from employess
+select * into #1 from employess
+select * from #1
+
+25)update #1
+set salary = 90000.00

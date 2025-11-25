@@ -1,0 +1,19 @@
+
+
+1)select Department, SUM(saleAmount)[Total saleAmount] from EmployeeSales
+group by Department
+
+select * from EmployeeSales
+
+3)select department,avg(saleAmount)[Average saleAmount] from EmployeeSales
+group by Department
+
+
+2)select EmployeeID,COUNT(EmployeeID)[Number of sales] from EmployeeSales
+group by EmployeeID
+
+5)select department,SUM(saleAmount)[Total saleAmount] from EmployeeSales
+group by Department
+
+
+select * from EmployeeSales 

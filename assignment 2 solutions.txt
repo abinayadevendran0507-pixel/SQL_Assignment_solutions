@@ -1,0 +1,17 @@
+
+
+
+
+select Firstname,(salary)[Maximum salary] from employess
+
+6)select firstname,lastname,salary from employess
+where salary = 95000.00
+
+select * from employess
+
+
+9)select firstname,lastname,departmentID from employess
+where DepartmentID = 101 
+
+8)select * from employess
+where salary = 95000.00
